@@ -1,0 +1,40 @@
+# ==========================
+# IGNORE PYTHON ENVIRONMENTS
+# ==========================
+myenv/
+venv/
+.env
+*.env
+
+# ==========================
+# IGNORE CHECKPOINTS
+# ==========================
+checkpoints/
+**/*.pth
+**/*.ckpt
+
+# ==========================
+# IGNORE PYTHON CACHE
+# ==========================
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# BUT KEEP SRC CODE (py files)
+!src/**/*.py
+
+# ==========================
+# IGNORE ALL __pycache__ IN SRC
+# ==========================
+src/**/__pycache__/
+
+# ==========================
+# SYSTEM / EDITOR FILES
+# ==========================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
